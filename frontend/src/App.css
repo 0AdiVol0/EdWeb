@@ -1,0 +1,221 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  padding: 20px;
+}
+
+html[data-theme="dark"] .App {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  background: var(--bg-primary);
+  padding: 25px 30px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px var(--shadow);
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 2rem;
+}
+
+.dashboard-header div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard-header span {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.dashboard-header button.logout-btn {
+  padding: 10px 20px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dashboard-header button.logout-btn:hover {
+  background: #b71c1c;
+}
+
+.dashboard-header button.dark-mode-toggle {
+  padding: 10px 15px;
+  background: var(--gradient);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.dashboard-header button.dark-mode-toggle:hover {
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+.dashboard section {
+  background: var(--bg-primary);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px var(--shadow);
+}
+
+.dashboard section h2 {
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  border-bottom: 3px solid var(--primary-dark);
+  padding-bottom: 10px;
+}
+
+.dashboard section > button {
+  padding: 12px 24px;
+  background: var(--gradient);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.dashboard section > button:hover {
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.3);
+}
+
+.dashboard ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard li {
+  background: var(--bg-secondary);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 4px solid var(--primary-dark);
+  transition: all 0.3s ease;
+}
+
+.dashboard li:hover {
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.15);
+  transform: translateX(5px);
+}
+
+.dashboard li h3 {
+  margin: 0 0 10px 0;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.dashboard li p {
+  margin: 8px 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.dashboard li button {
+  padding: 8px 16px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.dashboard li button:hover {
+  background: #b71c1c;
+}
+
+.form {
+  background: var(--bg-secondary);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input,
+.form textarea {
+  padding: 12px 15px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: var(--primary-dark);
+  box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.1);
+}
+
+.form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form button {
+  padding: 12px 24px;
+  background: var(--gradient);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form button:hover {
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.3);
+}
+
+.note {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.error {
+  color: #d32f2f;
+  background: #ffebee;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #d32f2f;
+}
+
+html[data-theme="dark"] .error {
+  background: #3a1515;
+  color: #ffb3ba;
+}
+
+p {
+  color: var(--text-primary);
+}
