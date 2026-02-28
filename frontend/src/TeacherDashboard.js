@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { useDarkMode } from './DarkModeContext';
 
 function TeacherDashboard({ user, token, onLogout }) {
   const [assignments, setAssignments] = useState([]);
@@ -10,7 +9,6 @@ function TeacherDashboard({ user, token, onLogout }) {
   const [showQuizForm, setShowQuizForm] = useState(false);
   const [newAssignment, setNewAssignment] = useState({ title: '', description: '', dueDate: '' });
   const [newQuiz, setNewQuiz] = useState({ title: '', description: '', questions: [] });
-  const { darkMode, toggleDarkMode } = useDarkMode();
 
   useEffect(() => {
     fetchData();
@@ -128,9 +126,6 @@ function TeacherDashboard({ user, token, onLogout }) {
       <div className="dashboard-header">
         <h1>Teacher Dashboard</h1>
         <div>
-          <button className="dark-mode-toggle" onClick={toggleDarkMode} title="Toggle dark mode">
-            {darkMode ? '☀️' : '🌙'}
-          </button>
           <span>Welcome, {user.username}</span>
           <button className="logout-btn" onClick={onLogout}>Logout</button>
         </div>

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "1772114976101",
+    "username": "A",
+    "password": "$2b$10$PE2RuxOvLuBhU3sapabtKO3ZJ5Eouopx6v9Sngwin6r5t9UOAbx62",
+    "role": "student",
+    "createdAt": "2026-02-26T14:09:36.101Z"
+  },
+  {
+    "id": "1772209138140",
+    "username": "B",
+    "email": "b@gmail.com",
+    "password": "$2b$10$BU1.gNQMnm.rbqBBCLCnb.VzfLQ8Y.0Qb12eHwTzpx6PhEsW5Grdy",
+    "role": "teacher",
+    "createdAt": "2026-02-27T16:18:58.140Z"
+  }
+]

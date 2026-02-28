@@ -40,7 +40,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #FF8C00 100%);
   min-height: 100vh;
   color: var(--text-primary);
 }

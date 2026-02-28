@@ -8,10 +8,10 @@ const TEACHER_SECRET_CODE = 'verysecretcode';
 
 // Register
 router.post('/register', async (req, res) => {
-  const { username, password, role, teacherCode } = req.body;
+  const { username, email, password, role, teacherCode } = req.body;
 
-  if (!username || !password || !role) {
-    return res.status(400).json({ error: 'Username, password, and role required' });
+  if (!username || !email || !password || !role) {
+    return res.status(400).json({ error: 'Username, email, password, and role required' });
   }
 
   if (!['student', 'teacher'].includes(role)) {
@@ -31,6 +31,7 @@ router.post('/register', async (req, res) => {
   const newUser = {
     id: Date.now().toString(),
     username,
+    email,
     password: hashedPassword,
     role,
     createdAt: new Date().toISOString(),

@@ -5,6 +5,7 @@ const dbDir = path.join(__dirname, 'data');
 const usersFile = path.join(dbDir, 'users.json');
 const assignmentsFile = path.join(dbDir, 'assignments.json');
 const quizzesFile = path.join(dbDir, 'quizzes.json');
+const eventsFile = path.join(dbDir, 'events.json'); // New path for events
 
 // Ensure data directory exists
 if (!fs.existsSync(dbDir)) {
@@ -21,6 +22,9 @@ const initDb = () => {
   }
   if (!fs.existsSync(quizzesFile)) {
     fs.writeFileSync(quizzesFile, JSON.stringify([], null, 2));
+  }
+  if (!fs.existsSync(eventsFile)) { // Initialize events.json
+    fs.writeFileSync(eventsFile, JSON.stringify([], null, 2));
   }
 };
 
@@ -50,4 +54,6 @@ module.exports = {
   setAssignments: (data) => writeFile(assignmentsFile, data),
   getQuizzes: () => readFile(quizzesFile),
   setQuizzes: (data) => writeFile(quizzesFile, data),
+  getEvents: () => readFile(eventsFile), // New function to get events
+  setEvents: (data) => writeFile(eventsFile, data), // New function to set events
 };

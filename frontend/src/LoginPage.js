@@ -3,6 +3,7 @@ import './LoginPage.css';
 
 function LoginPage({ onLogin }) {
   const [username, setUsername] = useState('');
+  const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
   const [role, setRole] = useState('student');
@@ -39,7 +40,7 @@ function LoginPage({ onLogin }) {
       if (isLoginMode) {
         payload = { username, password };
       } else {
-        payload = { username, password, role };
+        payload = { username, email, password, role };
         if (role === 'teacher') {
           payload.teacherCode = teacherCode;
         }
@@ -82,6 +83,7 @@ function LoginPage({ onLogin }) {
     setTouched({});
     // Reset form
     setUsername('');
+    setEmail('');
     setPassword('');
     setTeacherCode('');
     setRole('student');
@@ -203,8 +205,8 @@ function LoginPage({ onLogin }) {
               <div className="form-group">
                 <input
                   type="email"
-                  value={username}
-                  onChange={(e) => setUsername(e.target.value)}
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
                   onBlur={() => handleBlur('email')}
                   placeholder="Email"
                   required
